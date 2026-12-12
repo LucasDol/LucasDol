@@ -24,4 +24,4 @@ Python, APIs, n8n, Selenium e Git.
 
 ## Cursos
 
-Python avançado, Web Design na Origamid. Inglês intermediário. 
+Python, Web Design na Origamid. Inglês intermediário. 
